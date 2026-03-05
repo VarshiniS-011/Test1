@@ -1,0 +1,21 @@
+<1DOCTYPE html>
+<html>
+<head>
+<title>Simple AR Box Marker Less</title>
+<!-- A-Frame -->
+<script="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
+<!--AR.js -->
+<script src="https://cdn.jsdelivr.net/gh/AR-js-org/AR.js/aframe/build/aframe-ar.js"></script>
+</head>
+
+<body>
+<a-scene embedded arjs="sourceType: webcam; facingMode: user; debugUIEnabled: false;">
+<a-marker type="pattern" src="rainbow.patt">
+<a-box
+  position="0 0 -2"
+  rotation="0 45 0" 
+  color="pink"
+  scale="0.4 0.4 0.4">
+</a-box>
+</a-marker>
+</a-scene>
